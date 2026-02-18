@@ -13,7 +13,7 @@ const products = [
         category: "Laptops",
         price: 1200, 
         description: "Potencia desmedida para desarrolladores.",
-        image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&q=80" 
+        image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&q=75" 
     },
     { 
         id: 2, 
@@ -29,7 +29,7 @@ const products = [
         category: "Periféricos",
         price: 150, 
         description: "Switches azules ruidosos.",
-        image: "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=4000&auto=format&fit=crop" // BUG: Imagen de 5MB (Performance)
+        image: "https://images.unsplash.com/photo-1595225476474-87563907a212?q=80&w=400&auto=format&fit=crop" // BUG: Imagen de 5MB (Performance)
     },
     { 
         id: 4, 
@@ -37,7 +37,7 @@ const products = [
         category: "Periféricos",
         price: 60, 
         description: "Ergonomía total.",
-        image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&q=80"
+        image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&q=75"
     }
 ];
 
