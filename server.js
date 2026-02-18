@@ -51,7 +51,7 @@ app.get('/api/products', (req, res) => {
 
 // API: El developr hizo algo raro aqui, siempre deberia ser success
 app.post('/api/checkout', (req, res) => {
-    const shouldFail = Math.random() > 0.5;
+    const shouldFail = false;
     setTimeout(() => {
         if (shouldFail) {
             res.status(500).json({ 
